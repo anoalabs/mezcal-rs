@@ -167,6 +167,9 @@ impl Indexer {
         if !self.tip_is_canonical()? {
             eprintln!("[index] reorg detected at our tip");
             self.rollback_one()?;
+            // The replacement block usually lands at the same height: forget
+            // what was announced so the cache is rebuilt for it regardless.
+            *announced = None;
             return Ok(Step::Progress);
         }
         let height = self.db.height()?;
