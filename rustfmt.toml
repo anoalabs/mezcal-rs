@@ -1,0 +1,11 @@
+hard_tabs = false
+tab_spaces = 4
+
+max_width = 100
+use_small_heuristics = "Max"
+fn_params_layout = "Tall"
+chain_width = 80
+
+newline_style = "Unix"
+reorder_imports = true
+reorder_modules = true

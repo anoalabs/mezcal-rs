@@ -1,0 +1,26 @@
+{
+  "network": "mainnet",
+  "bitcoind_rpc_url": "http://127.0.0.1:8332",
+  "bitcoind_rpc_user": "rpcuser",
+  "bitcoind_rpc_pass": "rpcpass",
+  "electrs_esplora_url": "http://127.0.0.1:3000",
+  "db_path": "./db",
+  "genesis_block": 898750,
+  "host": "0.0.0.0",
+  "port": 9101,
+  "rpc_auth": null,
+  "ws": {
+    "enabled": true,
+    "port": 9102,
+    "cert_path": null,
+    "key_path": null
+  },
+  "fetch_workers": 12,
+  "prefetch_window": 48,
+  "block_poll_ms": 2000,
+  "undo_depth": 144,
+  "db_cache_mb": 256,
+  "tx_logs": true,
+  "shadowbanned_names": ["nigger", "beaner", "puto"],
+  "debug": false
+}

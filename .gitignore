@@ -1,0 +1,5 @@
+/target
+/db*
+/parity
+config.json
+*.log
